@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: blog-rest-api
+  datasource:
+    url: jdbc:mysql://localhost:3306/blogdb?createDatabaseIfNotExist=true
+    username: root
+    password: Cloud@123$
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
